@@ -1,16 +1,21 @@
 # MinaUI
 
-**Version: 1.1.1**
+MinaUI 1.1.1 は、外部ライブラリに依存しない CSS と JavaScript の UI フレームワークです。カードやレイアウトは CSS だけで表示できます。
 
-MinaUI は、Web サイト・ダッシュボード・ポートフォリオ・ランディングページまで同じ API で組み立てられる、依存関係のない汎用 CSS / JS UI フレームワークです。
-
-**Design Philosophy**: 「暗い背景に浮かぶ、質感のある面」を軸に、Pink / Violet / Glass のビジュアルアイデンティティを維持しつつ、面の階層(Surface → Frosted Glass → Liquid Glass)を明確に分離します。Glass / Glow は乱用せず、必要な面にだけ掛けることで、高級感・未来感と性能・可読性を両立させます。
-
-デフォルトは、`vrc.ossmxun.net` のような暗い背景、ピンク〜紫のグラデーション、半透明の面を持つビジュアルです。`data-theme="light"`、`data-style="flat"`、`data-accent="cyan"` などを切り替えるだけで、同じコンポーネントを別のプロダクトにも使えます。
+[デモ](demo/) · [利用ガイド](guide.md) · [公開 API](#公開-api) · [更新履歴](CHANGELOG.md)
 
 ## クイックスタート
 
-基本配布は `minaui.css` と `minaui.js` の 2 つです。JS は任意で、CSS コンポーネントは JS なしでも表示できます。WebGL Liquid Glass が必要なページだけ `minaui.glass.js` (MinaLiquid V3) を追加し、AquaCSS 2.0から段階移行する間だけ `minaui-aqua-compat.css` を追加します。
+| 用途 | 読み込むファイル |
+| --- | --- |
+| レイアウトと見た目 | [minaui.css](minaui.css) |
+| JavaScript による操作 | [minaui.js](minaui.js) |
+| WebGL Liquid Glass（MinaLiquid V3） | [minaui.glass.js](minaui.glass.js) · [解説](LIQUID-GLASS.md) |
+| AquaCSS 2.0 からの移行期間 | [minaui-aqua-compat.css](minaui-aqua-compat.css) · [移行手順](AQUA-MIGRATION.md) |
+
+既定のテーマは暗い背景とピンクから紫のグラデーションです。`data-theme="light"`、`data-style="flat"`、`data-accent="cyan"` で外観を変更できます。
+
+### カードの表示例
 
 ```html
 <link rel="stylesheet" href="./minaui.css">
