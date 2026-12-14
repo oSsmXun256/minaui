@@ -115,6 +115,9 @@
     },
 
     _moveTab: function (tab, event) {
+      if (event.key !== "Home" && event.key !== "End" &&
+          event.key !== "ArrowLeft" && event.key !== "ArrowRight" &&
+          event.key !== "ArrowUp" && event.key !== "ArrowDown") return false;
       var group = tab.closest("[data-mina-tabs]") || tab.parentElement;
       if (!group) return false;
       var tabs = Array.prototype.filter.call(group.querySelectorAll("[data-mina-tab]"), function (item) {
