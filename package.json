@@ -7,7 +7,7 @@
   "type": "module",
   "scripts": {
     "build": "node scripts/build.mjs",
-    "check": "node scripts/verify.mjs",
-    "test": "node scripts/verify.mjs"
+    "check": "node scripts/verify.mjs && node scripts/verify-dist.mjs",
+    "test": "npm run check"
   }
 }
