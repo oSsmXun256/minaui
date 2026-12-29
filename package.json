@@ -1,13 +1,13 @@
 {
   "name": "minaui",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "description": "A dependency-free, glass-ready CSS and JavaScript UI system.",
   "license": "MIT",
   "private": true,
   "type": "module",
   "scripts": {
     "build": "node scripts/build.mjs",
-    "check": "node scripts/verify.mjs",
-    "test": "node scripts/verify.mjs"
+    "check": "node scripts/verify.mjs && node scripts/verify-dist.mjs",
+    "test": "npm run check"
   }
 }

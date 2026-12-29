@@ -1,6 +1,6 @@
 # MinaUI
 
-MinaUI 1.1.1 は、外部ライブラリに依存しない CSS と JavaScript の UI フレームワークです。カードやレイアウトは CSS だけで表示できます。
+MinaUI 1.1.2 は、外部ライブラリに依存しない CSS と JavaScript の UI フレームワークです。カードやレイアウトは CSS だけで表示できます。
 
 [デモ](demo/) · [利用ガイド](guide.md) · [公開 API](#公開-api) · [更新履歴](CHANGELOG.md)
 
